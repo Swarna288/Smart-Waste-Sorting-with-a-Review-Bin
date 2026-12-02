@@ -1,0 +1,8 @@
+﻿id,created_at,filename,predicted_material,confidence,review_threshold,decision,reviewed_label,reviewed_at,is_reviewed,pending_review,agrees_with_reviewer
+1,2026-10-21T15:38:06.634766+00:00,metal1.jpg,metal,0.975323498249054,0.95,auto_sort,,,0,0,
+2,2026-10-21T17:39:22.130474+00:00,metal1.jpg,metal,0.975323498249054,0.95,auto_sort,metal,2026-10-21T17:51:55.402903+00:00,1,0,1
+3,2026-10-21T18:05:03.213717+00:00,metal1.jpg,metal,0.975323498249054,0.95,auto_sort,,,0,0,
+4,2026-10-21T18:17:15.621439+00:00,cardboard1.jpg,cardboard,0.9999923706054688,0.95,auto_sort,,,0,0,
+5,2026-10-21T18:19:38.945336+00:00,cardboard169.jpg,plastic,0.9327893257141113,0.95,review,cardboard,2026-10-21T18:35:19.093015+00:00,1,0,0
+6,2026-10-23T09:16:47.505222+00:00,camera-input-2026-10-23T09_16_42.547Z.jpg,cardboard,0.5828815698623657,0.95,review,plastic,2026-10-23T10:09:06.551800+00:00,1,0,0
+7,2026-10-23T10:08:34.907909+00:00,glass7.jpg,glass,0.9999914169311523,0.95,auto_sort,,,0,0,

@@ -1,0 +1,11 @@
+{
+  "evaluated_photos": 30,
+  "unreadable_photos": 0,
+  "overall_accuracy": 0.43333333333333335,
+  "review_threshold": 0.95,
+  "auto_sorted": 10,
+  "sent_to_review": 20,
+  "review_rate": 0.6666666666666667,
+  "auto_sort_accuracy": 0.9,
+  "auto_sort_errors": 1
+}

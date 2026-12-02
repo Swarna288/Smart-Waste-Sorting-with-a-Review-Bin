@@ -1,0 +1,11 @@
+{
+  "test_images": 379,
+  "overall_accuracy": 0.8839050131926122,
+  "macro_f1": 0.8824141988236965,
+  "review_threshold": 0.95,
+  "auto_sorted": 262,
+  "sent_to_review": 117,
+  "review_rate": 0.3087071240105541,
+  "auto_sort_accuracy": 0.9809160305343512,
+  "auto_sort_errors": 5
+}

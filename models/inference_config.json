@@ -1,0 +1,12 @@
+{
+  "review_threshold": 0.95,
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "model_name": "mobilenet_v3_small"
+}
