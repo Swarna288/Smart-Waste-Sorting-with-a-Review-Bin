@@ -115,7 +115,7 @@ Smart-Waste-Sorting-with-a-Review-Bin/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Smart-Waste-Sorting-with-a-Review-Bin.git
+git clone https://github.com/Swarna288/Smart-Waste-Sorting-with-a-Review-Bin.git
 ```
 
 ### 2. Navigate to the Project Folder
